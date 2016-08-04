@@ -1,6 +1,5 @@
 Roadmap
 
-* v0.9 ALFA - All initial translation completed - Se termina la traducción inicial.
 * v1.0 BETA - Proofreading and normalization completed - Se termina la revisión y normalización de palabras.
 
 We expect this version to run on development enviroments.
